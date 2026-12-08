@@ -1,6 +1,3 @@
-<<<<<<< HEAD
 Buy pizza
-=======
 Buy bread
->>>>>>> breakfast
 Buy flour
